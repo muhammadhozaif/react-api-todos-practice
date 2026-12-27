@@ -24,8 +24,8 @@ A simple React + Vite practice application that fetches and displays todo items 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/muhammadhozaif/Fetching-from-Api-practice.git
-   cd Fetching-from-Api-practice
+   git clone https://github.com/muhammadhozaif/react-api-todos-practice.git
+   cd react-api-todos-practice
    ```
 
 2. **Install dependencies**
